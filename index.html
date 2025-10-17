@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escribe y Cuida el Agua 💧</title>
+    <link rel="stylesheet" href="typing_game_style.css">
+</head>
+<body>
+    <div id="juego-contenedor">
+        <h1>¡Escribe y Cuida el Agua! 💧</h1>
+        
+        <div id="marcadores">
+            <p>Puntuación: <span id="puntuacion">0</span></p>
+            <p>Tiempo: <span id="tiempo">15s</span></p>
+        </div>
+
+        <div id="frase-contenedor">
+            <p id="frase-a-escribir">Presiona INICIAR</p>
+            <div style="display: flex; justify-content: center; align-items: center; gap: 10px;">
+                <input type="text" id="area-escritura" placeholder="Empieza a escribir aquí..." disabled>
+                <button id="verificar-btn" disabled>VERIFICAR</button> </div>
+        </div>
+        
+        <p id="feedback"></p>
+
+        <button id="iniciar-juego">INICIAR JUEGO</button>
+        
+        <div id="resultado" style="display: none;">
+            <p id="resultado-mensaje"></p>
+        </div>
+    </div>
+
+    <script src="typing_game_script.js"></script>
+</body>
+</html>

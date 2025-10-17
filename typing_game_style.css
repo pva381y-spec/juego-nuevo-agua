@@ -1,0 +1,115 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    /* Fondo con tonos azules para el agua */
+    background: linear-gradient(135deg, #e0f7fa, #81d4fa);
+    color: #333;
+}
+
+#juego-contenedor {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #01579b;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+#marcadores {
+    display: flex;
+    justify-content: space-around;
+    font-weight: bold;
+    margin-bottom: 20px;
+    background-color: #e3f2fd; /* Azul muy claro */
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #b3e5fc;
+}
+
+#frase-contenedor {
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 2px dashed #4fc3f7;
+}
+
+#frase-a-escribir {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #00838f;
+    margin-top: 0;
+}
+
+/* Estilos para el campo de texto y el botón VERIFICAR */
+#area-escritura {
+    flex-grow: 1; /* Permite que el campo de texto ocupe el espacio restante */
+    padding: 10px;
+    font-size: 1em;
+    border: 2px solid #b3e5fc;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+#verificar-btn {
+    padding: 10px 15px;
+    font-size: 1em;
+    margin-top: 10px;
+    width: auto; /* Ajustamos para que no ocupe todo el ancho */
+}
+
+#area-escritura:focus {
+    border-color: #00b0ff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 176, 255, 0.5);
+}
+
+button {
+    padding: 12px 25px;
+    background-color: #00b0ff; /* Azul vibrante */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #0091ea;
+}
+
+/* Colores de Feedback */
+#feedback {
+    margin-top: 10px;
+    font-weight: bold;
+}
+.feedback-ok { color: #28a745; }
+.feedback-error { color: #dc3545; }
+
+/* Estilos de Resultado Final */
+#resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #ffe0b2;
+    border-radius: 8px;
+    border: 2px solid #ffb74d;
+}
+#resultado-mensaje {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #e65100;
+}
